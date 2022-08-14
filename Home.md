@@ -1,4 +1,4 @@
-# Welcome to the TCG wiki!
+# Welcome to the ExNihilo wiki!
 # Table of contents
 
 # Basic concepts 
@@ -23,7 +23,7 @@ Canvas canvas = new Canvas(canvasSize)
                 new Ellipse()
                     .WithPoint(center)
                     .WithSize(new Size(150))
-                    .WithType(TCG.Base.Utils.DrawableType.FillWithOutline)
+                    .WithType(ExNihilo.Base.Utils.DrawableType.FillWithOutline)
                     .WithBrush(brush =>
                     {
                         brush.WithColor(Color.Black);
@@ -34,7 +34,7 @@ Canvas canvas = new Canvas(canvasSize)
                     .WithPoint(center)
                     .WithContent("SAMPLE")
                     .WithFontFamily(fontFamily)
-                    .WithType(TCG.Base.Utils.DrawableType.Filled))
+                    .WithType(ExNihilo.Base.Utils.DrawableType.Filled))
     );
 canvas.Render().SaveAsPng("./result.png");
 ```
@@ -65,7 +65,7 @@ Canvas canvas = new Canvas(canvasSize)
                     })
                     .WithRandomizedBrush(10)
                     .WithFontFamily(fontFamily)
-                    .WithType(TCG.Base.Utils.DrawableType.Filled))
+                    .WithType(ExNihilo.Base.Utils.DrawableType.Filled))
     );
 
 int seed = 5;
@@ -128,8 +128,8 @@ Polygon polygon =
         .WithBrush(Brushes.Solid(Color.Peru))
         .WithType(DrawableType.Filled);
 
-TCG.Drawables.Rectangle rectangle =
-    new TCG.Drawables.Rectangle(50, 200, 100, 50)
+ExNihilo.Drawables.Rectangle rectangle =
+    new ExNihilo.Drawables.Rectangle(50, 200, 100, 50)
     .WithPen(Pens.Dash(Color.Olive, 5))
     .WithType(DrawableType.Outlined);
 
