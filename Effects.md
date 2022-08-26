@@ -104,7 +104,7 @@ Applies a old Lomograph camera toning effect.
 Multiplicate alpha component.  
 | Property | Description | Type | Value |
 |----------|-------------|------|------|
-| Amount| The proportion of the conversion | float | [0, float.1] |  
+| Amount| The proportion of the conversion | float | [0, 1] |  
 
 ![Opacity_0_](https://user-images.githubusercontent.com/44768267/186759342-2e102d92-4d9c-4ef6-9fd3-7387f5e130b5.png)  
 ***
@@ -120,8 +120,80 @@ Applies a sepia toning effect.
 Applies radial vignette effect.  
 ![Vignette_0_](https://user-images.githubusercontent.com/44768267/186759393-5cb30410-540c-499a-8231-910dc4ba8eff.png)  
 
+
+
 ## Convultional effects
-1
+**BokehBlur**  
+Applies bokeh blur effect.  
+| Property | Description | Type | Value |
+|----------|-------------|------|------|
+| Radius| The 'radius' value representing the size </br>of the area to sample | int | [1, int.MaxValue] |  
+| Components| The 'components' value representing the </br>number of kernels to use to approximate the bokeh effect | float | [1, int.MaxValue] |  
+| Gamma| The gamma highlight factor to use to emphasize bright spots in the source image | float | [1, float.MaxValue] |  
+
+![BokehBlur_0_](https://user-images.githubusercontent.com/44768267/186985373-b25379bf-7459-46cb-93de-7fcd2b3a759f.png)
+
+***
+**BoxBlur**  
+Applies box blur effect. [wiki](https://en.wikipedia.org/wiki/Bokeh)   
+| Property | Description | Type | Value |
+|----------|-------------|------|------|
+| Radius| The 'radius' value representing the size </br>of the area to sample | int | [1, int.MaxValue] |  
+
+![BoxBlur_0_](https://user-images.githubusercontent.com/44768267/186985406-0fe35bca-fef3-4ab9-834a-26bbc42382b3.png)  
+
+***
+**Crystallize**  
+Applies crystallization effect.  
+| Property | Description | Type | Value |
+|----------|-------------|------|------|
+| CrystalsCount| The number of crystals into which </br>the image will be divided | int | [1, int.MaxValue] |  
+
+![Crystallize_0_](https://user-images.githubusercontent.com/44768267/186985588-f41f56fa-41da-408b-9e44-5fed1c455e98.png)
+
+***
+**GaussianBlur**  
+Applies gaussian blue effect. [wiki](https://en.wikipedia.org/wiki/Gaussian_blur)   
+| Property | Description | Type | Value |
+|----------|-------------|------|------|
+| Sigma| The 'sigma' value representing </br>the weight of the blur | float | [0, 1] |  
+
+![GaussianBlur_0_](https://user-images.githubusercontent.com/44768267/186985626-f594767e-928c-4798-ba7c-bedee579485b.png)
+
+***
+**GaussianSharpen**  
+Applies gaussian sharp effect.  
+| Property | Description | Type | Value |
+|----------|-------------|------|------|
+| Sigma| The 'sigma' value representing the weight of the blur | float | [0, 1] |  
+
+![GaussianSharpen_0_](https://user-images.githubusercontent.com/44768267/186985644-117b045c-cb03-49e4-96f4-3147916e2171.png)
+
+***
+**OilPaint**  
+Alters the colors of the image recreating an oil painting effect.   
+| Property | Description | Type | Value |
+|----------|-------------|------|------|
+| Levels| The number of intensity levels. </br>Higher values result in a broader range of color </br>intensities forming part of the result image | int | [1, int.MaxValue] |
+| BrushSize| The number of neighboring pixels used in </br>calculating each individual pixel value | int | [1, int.MaxValue] |  
+
+![OilPaint_0_](https://user-images.githubusercontent.com/44768267/186985667-edb85728-86b7-4db5-aff8-0aa9e95e8d87.png)
+
+***
+**Pixelate**  
+Pixelate image by given pixel size.   
+| Property | Description | Type | Value |
+|----------|-------------|------|------|
+| PixelSize| The size of the pixels | int | [1, int.MaxValue] |  
+
+![Pixelate_0_](https://user-images.githubusercontent.com/44768267/186985687-ad932c1d-c751-4726-9544-48c23d0e98fb.png)
+
+***
+**Quantize**  
+Applies quantization effect.   
+
+![Quantize_0_](https://user-images.githubusercontent.com/44768267/186985708-6d504e79-9818-4fb0-b919-229c2b69c055.png)
+
 ## Distortional effects
 1
 ## Noise effects
