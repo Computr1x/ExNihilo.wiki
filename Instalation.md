@@ -1,6 +1,6 @@
 # Import dll  
-WIP  
+Available version you can find on [realeases page](https://github.com/Computr1x/ExNihilo/releases).
 
 
 # Nuget package  
-WIP
+`nuget install ExNihilo` [[link](https://www.nuget.org/packages/ExNihilo/)]
