@@ -1,10 +1,10 @@
 # Welcome to the ExNihilo wiki!  
 
 ## Installation  
-* [Import dll](https://github.com/Computr1x/ExNihilo/wiki/Getting-started)  
+* [Import dll](https://github.com/Computr1x/ExNihilo/wiki/Instalation#import-dll)  
 Installing a library by importing a dll into a project.
-* [Nuget package](https://github.com/Computr1x/ExNihilo/wiki/Getting-started)  
-Installing a Library Using the Nuget Package Manager.
+* [Nuget package](https://github.com/Computr1x/ExNihilo/wiki/Instalation#nuget-package)  
+Installing a library using the Nuget package manager.
 
 ## Using 
 * [Getting started](https://github.com/Computr1x/ExNihilo/wiki/Getting-started)  
@@ -13,9 +13,9 @@ Shows the basic concepts of working with the library.
 List of visual objects to draw.
 * [Effects](https://github.com/Computr1x/ExNihilo/wiki/Effects)  
 List of effects for visuals and cotainers.
-* [Saving/Generation](https://github.com/Computr1x/ExNihilo/wiki/Getting-started)  
+* [Saving/Generation](https://github.com/Computr1x/ExNihilo/wiki/Saving-and-generation)  
 Shows the capabilities for automating the generation and saving of images.
 
 ## Building 
-* [Building from sourse](https://github.com/Computr1x/ExNihilo/wiki/Building-from-sourse)  
+* [Building from sourse](https://github.com/Computr1x/ExNihilo/wiki/Building#building-from-sourse)  
 All the steps needed to build a custom version of ExNihilo.
