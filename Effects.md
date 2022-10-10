@@ -338,7 +338,7 @@ Apply gaussian noise effect.
 | Property | Description | Type | Value |
 |----------|-------------|------|-------|
 | Seed| Randomization seed value | int | [0, int.MaxValue] |  
-| Amount| Wave amplitude | float | [0, 1] |  
+| Opacity| Noise opacity | float | [0, 1] |  
 | Monochrome| Define is noise monochrome or not | bool | [false, true] |  
 
 ![GaussianNoise_0](https://user-images.githubusercontent.com/44768267/194776411-53df7ae8-9d45-4f4d-9f54-bb49ef9d5f17.png)
@@ -352,9 +352,10 @@ Apply perlin noise effect.
 | Seed| Randomization seed value | int | [0, int.MaxValue] |  
 | Octaves| The number of octaves control the amount<br> of detail of Perlin noise | int | [1, int.MaxValue] |  
 | Persistence| A multiplier that determines how quickly<br> the amplitudes diminish for each successive<br> octave in a Perlin-noise function | float | [0, 1] |  
+| Opacity| Noise opacity | float | [0, 1] |  
 | Monochrome| Define is noise monochrome or not | bool | [false, true] |  
 
-![PerlinNoise_0](https://user-images.githubusercontent.com/44768267/194775498-5cb78d01-8da0-4d68-b6c3-4439355dca87.png)
+![PerlinNoise_0](https://user-images.githubusercontent.com/44768267/194877841-02573987-fcb6-42a1-b85a-34e9b147af8e.png)
 
 ## Transform effects
 
