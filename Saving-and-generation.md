@@ -1,6 +1,6 @@
 # Saving
 
-The library allows you to save an image in three ways:
+The library allows you to save an image in two ways:
 1. Saving directly using ImageSharp.Image
 ``` cs
 container.Render().SaveAsPng(path)
