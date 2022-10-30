@@ -1,10 +1,11 @@
 # Welcome to the ExNihilo wiki!  
 
 ## Installation  
-* [Import dll](https://github.com/Computr1x/ExNihilo/wiki/Instalation#import-dll)  
-Installing a library by importing a dll into a project.
 * [Nuget package](https://github.com/Computr1x/ExNihilo/wiki/Instalation#nuget-package)  
 Installing a library using the Nuget package manager.
+* [Import dll](https://github.com/Computr1x/ExNihilo/wiki/Instalation#import-dll)  
+Installing a library by importing a dll into a project.
+
 
 ## Using 
 * [Getting started](https://github.com/Computr1x/ExNihilo/wiki/Getting-started)  
