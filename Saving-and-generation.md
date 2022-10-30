@@ -1,4 +1,4 @@
-## Saving
+# Saving
 
 The library allows you to save an image in three ways:
 1. Saving directly using ImageSharp.Image
@@ -24,7 +24,7 @@ new Image Saver(images)
 
 There is also support for asynchronous file operations using the SaveAsync and SaveAsZipAsync methods.
 
-## Generation  
+# Generation  
 
 In order to generate different images, you need to set random parameters for container objects.
 The library allows you to generate images in three ways:
