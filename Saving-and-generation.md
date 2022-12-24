@@ -8,7 +8,7 @@ container.Render().SaveAsPng(path)
 
 2. Use the ImageSaver utility class. This class is suitable for simplifying saving multiple images.
 ``` cs
-new Image Saver(images)
+new ImageSaver(images)
     .WithOutputType(ImageType.Png)
     .WithOutputPath("./")
     .CreateFolder("Results")
@@ -17,7 +17,7 @@ new Image Saver(images)
 
 or to save to a zip archive, use the SaveAsZip method
 ``` cs
-new Image Saver(images)
+new ImageSaver(images)
     .WithOutputPath("./")
     .SaveAsZip();
 ```
